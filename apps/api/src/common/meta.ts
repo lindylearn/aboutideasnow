@@ -54,7 +54,7 @@ async function findDateUsingGPT(text: string): Promise<Date | undefined> {
 
     try {
         const response = await openai.chat.completions.create({
-            model: "gpt-5-mini-2025-08-07",
+            model: "gpt-6.1-terra",
             max_completion_tokens: 50,
             messages: [
                 {
